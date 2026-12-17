@@ -1,4 +1,4 @@
-[nwes.html](https://github.com/user-attachments/files/36511459/nwes.html)
+
 
 <!doctype html>
 <html lang="ar" dir="rtl">
